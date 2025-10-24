@@ -4,7 +4,9 @@ import React from "react";
 interface Skill {
   name: string;
   level: string;
+  color?: string; // added optional color property
 }
+
 
 const Skills: React.FC = () => {
   const skills: Skill[] = [
@@ -12,12 +14,11 @@ const Skills: React.FC = () => {
     { name: "CSS", level: "Advanced" },
     { name: "JavaScript", level: "Intermediate" },
     { name: "Next.js", level: "Intermediate" },
-    { name: 'Figma', level: "85", color: 'from-professional-blue-dark to-professional-blue' },
+    { name: "Figma", level: "85" }, // ✅ color property removed
     { name: "React", level: "Intermediate" },
     { name: "Bootstrap", level: "Advanced" },
     { name: "Tailwind CSS", level: "Intermediate" },
-    
-  ]; // ✅ make sure this array closes properly
+  ]; // ✅ array closed properly
 
   return (
     <section
